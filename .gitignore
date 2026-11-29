@@ -1,0 +1,5 @@
+prompt.txt
+node_modules/
+out/
+transcripts.tar.gz
+.DS_Store
