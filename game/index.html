@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RUNTUH — Build, Break, Fly | make.fun physics sandbox</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #141a28; overflow: hidden; }
+  #game { display: block; width: 100vw; height: 100vh; object-fit: contain; background: #2b3a67; }
+  #fallback {
+    position: fixed; left: 12px; bottom: 12px; z-index: 5;
+    font: 12px sans-serif; color: #cbb693; background: rgba(20,26,40,0.7);
+    padding: 6px 10px; border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
